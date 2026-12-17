@@ -77,61 +77,6 @@ Links:
 
 O notebook concentra a extração, o tratamento, as validações, a análise exploratória, as visualizações e a documentação das decisões metodológicas.
 
-## Como executar
-
-### Opção 1 — Google Colab
-
-1. Baixe ou clone este repositório.
-2. Acesse o [Google Colab](https://colab.research.google.com/).
-3. Faça upload do arquivo `MVP Análise de Dados e Boas Práticas.ipynb` ou abra-o a partir do GitHub.
-4. Execute as células em ordem, de cima para baixo.
-5. Autorize a conexão com a internet para consultar a API pública do SIDRA.
-6. Confira as mensagens de validação, tabelas e gráficos gerados.
-
-### Opção 2 — Ambiente local
-
-1. Instale Python 3.
-2. Clone o repositório:
-
-   ```bash
-   git clone URL_DO_SEU_REPOSITORIO
-   cd NOME_DO_REPOSITORIO
-   ```
-
-3. (Recomendado) Crie e ative um ambiente virtual:
-
-   ```bash
-   python -m venv .venv
-   ```
-
-   Windows:
-
-   ```bash
-   .venv\Scripts\activate
-   ```
-
-   Linux/macOS:
-
-   ```bash
-   source .venv/bin/activate
-   ```
-
-4. Instale as dependências:
-
-   ```bash
-   pip install sidrapy==0.1.4 pandas numpy plotly ipywidgets jupyter
-   ```
-
-5. Inicie o Jupyter:
-
-   ```bash
-   jupyter notebook
-   ```
-
-6. Abra o notebook e execute todas as células em sequência.
-
-O notebook também contém comandos de instalação das bibliotecas. Em ambientes gerenciados, como Colab, pode ser necessário reiniciar o ambiente após a instalação de pacotes.
-
 ## Etapas do processamento
 
 1. **Extração:** consulta à tabela 5938 do SIDRA para todas as UFs e anos de 2002 a 2023.
